@@ -193,19 +193,6 @@ Authentication is implemented using **JWT (JSON Web Token)**.
 
 ---
 
-## Future Enhancements
-
-- Email notifications
-- QR Code event tickets
-- Payment gateway integration
-- Event reminders
-- Search and filtering
-- Event analytics
-- Dark mode
-- Real-time notifications
-
----
-
 ## Contributing
 
 Contributions are welcome.
@@ -236,4 +223,4 @@ National Institute of Technology (NIT), Kurukshetra
 ⭐ If you found this project useful, please consider giving it a star on GitHub!
 ---
 
-⭐ If you found this project useful, consider giving it a star on GitHub!
+
